@@ -7,7 +7,7 @@
 
 Правила та рекомендації для написання коду мовою Python у контексті автоматизації та обробки даних за PEP 8
 
-Методи рефакторингу коду програмного забезпечення у мові програмуванні С++ (Replace Magic Number with Symbolic Constant, Replace Conditional with Polymorphism, Rename Method) у сфері розробки ПЗ
+Практичне застосування методів рефакторингу коду на C# у геймдеві (Replace Magic Number, Replace Conditional with Polymorphism та Rename Method)
 
 Програмна система для контролю якості косметичних засобів
 
